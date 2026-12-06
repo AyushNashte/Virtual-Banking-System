@@ -3,10 +3,8 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
-.idea/
 *.iml/
-target/
-demo/src/main/resources/application.properties
+application.properties
 
 ### STS ###
 .apt_generated
@@ -18,7 +16,7 @@ demo/src/main/resources/application.properties
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -35,3 +33,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Maven ###
+target/
