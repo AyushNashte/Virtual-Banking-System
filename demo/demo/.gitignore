@@ -6,8 +6,7 @@ target/
 .idea/
 *.iml/
 target/
-src/main/resources/
-application.properties
+demo/src/main/resources/application.properties
 
 ### STS ###
 .apt_generated
